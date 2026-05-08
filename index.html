@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <!-- ===== META: 基本設定 ===== -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- ===== SEO: meta基本設定 ===== -->
+    <title>最高品質の富山牛を堪能するステーキハウス | 新村肉店 - 富山の極上肉体験</title>
+    <meta name="description" content="富山県の豊かな自然が育んだ至高の富山牛。新村肉店では、厳選された黒毛和牛と熟成豚肉を、併設のステーキハウスにて最高の焼き加減でご提供いたします。職人がこだわり抜いた肉の旨味を、心ゆくまでご堪能ください。">
+    <meta name="keywords" content="新村肉店,富山牛,ステーキハウス,黒毛和牛,富山グルメ,熟成肉,精肉店,高級ディナー">
+    <meta name="author" content="新村肉店">
+    <link rel="canonical" href="https://example.com/niimura-nikuten/">
+
+    <!-- ===== SEO: OGP (SNS共有用) ===== -->
+    <meta property="og:title" content="最高品質の富山牛を堪能するステーキハウス | 新村肉店">
+    <meta property="og:description" content="富山県の豊かな自然が育んだ至高の富山牛。併設のステーキハウスで至福のひとときを。">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://example.com/niimura-nikuten/">
+    <meta property="og:image" content="https://muraimuneaki.net/urayama/images/rec/9.jpg">
+    <meta property="og:site_name" content="新村肉店">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <!-- ===== SEO: 構造化データ (JSON-LD) ===== -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Restaurant",
+      "name": "新村肉店",
+      "address": {
+        "@type": "PostalAddress",
+        "addressRegion": "富山県",
+        "addressLocality": "富山市",
+        "streetAddress": "中央通り 1-2-3"
+      },
+      "priceRange": "¥¥¥¥",
+      "servesCuisine": "Steak"
+    }
+    </script>
+
+    <!-- ===== STYLE: CSS変数定義 ===== -->
+    <style>
+        :root {
+            --bg-body: #1a1410;
+            --bg-section-alt: #251c14;
+            --bg-footer: #0f0c08;
+            --color-gold: #d4af37;
+            --color-gold-light: #f5e6c8;
+            --color-text: #e0d0b8;
+            --font-main: 'Yu Mincho', 'Georgia', serif;
+        }
+
+        /* ===== STYLE: リセット・共通 ===== */
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { background-color: var(--bg-body); color: var(--color-text); font-family: var(--font-main); line-height: 1.8; letter-spacing: 0.1em; }
+        .container { max-width: 1140px; margin: 0 auto; padding: 0 20px; }
+        h1, h2, h3 { color: var(--color-gold); font-weight: normal; margin-bottom: 20px; }
+        section { padding: 120px 20px; }
+        .bg-alt { background-color: var(--bg-section-alt); }
+        a { text-decoration: none; color: inherit; transition: 0.3s; }
+        button { cursor: pointer; }
+        .img-fluid { max-width: 100%; height: auto; display: block; border: 1px solid var(--color-gold); }
+
+        /* ===== STYLE: ナビゲーション ===== */
+        header { position: fixed; top: 0; width: 100%; z-index: 1000; background: rgba(15, 12, 8, 0.95); border-bottom: 1px solid var(--color-gold); }
+        .nav-inner { display: flex; justify-content: space-between; align-items: center; height: 80px; max-width: 1140px; margin: 0 auto; padding: 0 20px; }
+        .nav-links { display: flex; gap: 40px; font-size: 0.9rem; text-transform: uppercase; }
+        .hamburger { display: none; background: none; border: none; color: var(--color-gold); font-size: 24px; }
+
+        /* ===== STYLE: ヒーローセクション ===== */
+        .hero { height: 100vh; background: linear-gradient(135deg, #1a1410, #3a2a1a); display: flex; align-items: center; justify-content: center; text-align: center; border-bottom: 2px solid var(--color-gold); position: relative; }
+        .hero-content { z-index: 1; }
+        .hero h1 { font-size: 3.5rem; margin-bottom: 30px; letter-spacing: 0.2em; }
+        .hero p { font-size: 1.2rem; margin-bottom: 50px; }
+        .btn { display: inline-block; padding: 18px 45px; border: 1px solid var(--color-gold); color: var(--color-gold); transition: 0.5s; letter-spacing: 0.2em; }
+        .btn:hover { background: var(--color-gold); color: var(--bg-body); }
+
+        /* ===== STYLE: カード・グリッド ===== */
+        .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; margin-top: 60px; }
+        .card { padding: 40px; border: 1px solid #4a3a2a; background: rgba(0,0,0,0.3); transition: 0.4s; }
+        .card:hover { border-color: var(--color-gold); }
+        .card h3 { font-size: 1.5rem; }
+
+        /* ===== STYLE: フォーム ===== */
+        .contact-form { max-width: 600px; margin: 60px auto 0; }
+        .form-group { margin-bottom: 25px; }
+        input, textarea { width: 100%; padding: 15px; background: #1a1410; border: 1px solid #4a3a2a; color: var(--color-gold-light); transition: 0.3s; }
+        input:focus, textarea:focus { border-color: var(--color-gold); outline: none; }
+
+        /* ===== STYLE: フッター ===== */
+        footer { background: var(--bg-footer); padding: 80px 20px; text-align: center; border-top: 1px solid var(--color-gold); }
+
+        /* ===== STYLE: アニメーション ===== */
+        .fade-in { opacity: 0; transform: translateY(40px); transition: 1.2s cubic-bezier(0.2, 0, 0, 1); }
+        .is-visible { opacity: 1; transform: translateY(0); }
+
+        /* ===== STYLE: レスポンシブ (タブレット) ===== */
+        @media (max-width: 1023px) {
+            .grid { grid-template-columns: repeat(2, 1fr); }
+            .hero h1 { font-size: 2.5rem; }
+        }
+
+        /* ===== STYLE: レスポンシブ (スマホ) ===== */
+        @media (max-width: 767px) {
+            .nav-links { display: none; position: absolute; top: 80px; left: 0; width: 100%; background: var(--bg-footer); flex-direction: column; text-align: center; padding: 40px 0; border-bottom: 1px solid var(--color-gold); }
+            .nav-links.active { display: flex; }
+            .hamburger { display: block; }
+            .grid { grid-template-columns: 1fr; }
+            .hero h1 { font-size: 1.8rem; }
+            section { padding: 60px 20px; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ===== SECTION: ナビゲーションバー ===== -->
+    <header>
+        <div class="nav-inner">
+            <div style="font-size: 1.5rem; color: var(--color-gold); font-weight: bold;">NIIMURA NIKUTEN</div>
+            <nav class="nav-links" id="nav-menu">
+                <a href="#about">About</a>
+                <a href="#features">Features</a>
+                <a href="#menu">Menu</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            <button class="hamburger" onclick="toggleMenu()">MENU</button>
+        </div>
+    </header>
+
+    <!-- ===== SECTION: ヒーロー ===== -->
+    <section class="hero">
+        <div class="container hero-content">
+            <h1>至高の富山牛を、極上のステーキで。</h1>
+            <p>創業より受け継がれる目利きと、職人の炎が織りなす究極の味わい。</p>
+            <a href="#contact" class="btn">ご予約・お問い合わせ</a>
+        </div>
+    </section>
+
+    <!-- ===== SECTION: About / 概要 ===== -->
+    <section id="about" class="fade-in">
+        <div class="container">
+            <h2 style="text-align: center;">創業のこだわり</h2>
+            <div style="max-width: 800px; margin: 0 auto; text-align: center;">
+                <p>新村肉店は、富山の地で長年、精肉の目利きとして歩んでまいりました。私たちが提供するのは、単なる食材ではありません。生産者の情熱、富山の自然が育んだ生命の恩恵、そしてそれを最高の状態で皆様にお届けする職人の誇りです。ステーキハウスを併設したことで、精肉店ならではの鮮度と品質を、そのまま調理の現場へ繋げることに成功しました。一口食べればわかる、肉本来の芳醇な旨味。ぜひ五感で体験してください。</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== SECTION: 特徴・強み ===== -->
+    <section id="features" class="bg-alt fade-in">
+        <div class="container">
+            <h2 style="text-align: center;">三つの約束</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3>厳選された富山牛</h3>
+                    <p>県内の契約農家から直接買い付け。厳しい基準をクリアした最高ランクの黒毛和牛のみを、一頭買いで仕入れています。</p>
+                </div>
+                <div class="card">
+                    <h3>職人の熟成技術</h3>
+                    <p>肉の旨味を最大限に引き出すため、温度・湿度を徹底管理した専用庫で独自の熟成期間を設けています。</p>
+                </div>
+                <div class="card">
+                    <h3>極上のステーキ体験</h3>
+                    <p>精肉店に併設されたステーキハウスでは、熟練のシェフが肉の部位ごとに最適な焼き加減でご提供いたします。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== SECTION: サービス・コンテンツ詳細 ===== -->
+    <section id="menu" class="fade-in">
+        <div class="container">
+            <h2 style="text-align: center;">至福の逸品</h2>
+            <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 60px; margin-top: 60px;">
+                <div style="flex: 1; min-width: 300px;">
+                    <img src="https://muraimuneaki.net/urayama/images/rec/9.jpg" alt="富山牛のステーキ" class="img-fluid">
+                </div>
+                <div style="flex: 1; min-width: 300px;">
+                    <h3>富山牛 サーロインステーキ</h3>
+                    <p style="margin-bottom: 20px;">口の中でとろけるような脂の甘みと、赤身の濃厚な旨味が絶妙なバランス。まずは塩のみで、その深い味わいをお愉しみください。私たちが自信を持ってご提供する、まさに富山の宝です。</p>
+                    <p>熟練のシェフが、お客様の目の前で最も美しい焼き加減に仕上げます。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== SECTION: お問い合わせフォーム ===== -->
+    <section id="contact" class="bg-alt fade-in">
+        <div class="container">
+            <h2 style="text-align: center;">ご予約・お問い合わせ</h2>
+            <div class="contact-form">
+                <form id="contactForm">
+                    <div class="form-group"><input type="text" placeholder="お名前" required></div>
+                    <div class="form-group"><input type="email" placeholder="メールアドレス" required></div>
+                    <div class="form-group"><textarea rows="5" placeholder="ご予約人数・日時など"></textarea></div>
+                    <button type="submit" class="btn" style="width: 100%;">送信する</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== SECTION: フッター ===== -->
+    <footer>
+        <div class="container">
+            <p style="font-size: 1.2rem; margin-bottom: 20px; color: var(--color-gold);">新村肉店</p>
+            <p>&copy; 2024 Niimura Nikuten All Rights Reserved.</p>
+            <p style="margin-top: 10px; font-size: 0.9rem;">富山県富山市中央通り 1-2-3 | TEL: 076-XXX-XXXX</p>
+        </div>
+    </footer>
+
+    <script>
+        // ===== JS: ハンバーガーメニュー =====
+        function toggleMenu() {
+            document.getElementById('nav-menu').classList.toggle('active');
+        }
+
+        // ===== JS: スムーススクロール =====
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({ behavior: 'smooth' });
+                document.getElementById('nav-menu').classList.remove('active');
+            });
+        });
+
+        // ===== JS: スクロールアニメーション =====
+        window.addEventListener('scroll', () => {
+            document.querySelectorAll('.fade-in').forEach(el => {
+                const rect = el.getBoundingClientRect();
+                if (rect.top < window.innerHeight - 150) {
+                    el.classList.add('is-visible');
+                }
+            });
+        });
+
+        // ===== JS: フォーム送信処理 =====
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('お問い合わせありがとうございます。担当者より折り返しご連絡いたします。');
+            this.reset();
+        });
+    </script>
+</body>
+</html>
